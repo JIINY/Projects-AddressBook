@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\IO\CharInputHandler.cpp" />
+    <ClCompile Include="src\IO\IntInputHandler.cpp" />
+    <ClCompile Include="src\Common\ResultUtils.cpp" />
+    <ClCompile Include="src\Common\VariantUtils.cpp" />
+    <ClCompile Include="src\Data\AddressBook.cpp" />
+    <ClCompile Include="src\Data\Personal.cpp" />
+    <ClCompile Include="src\IO\ErrorPrintHandler.cpp" />
+    <ClCompile Include="src\IO\InputHandler.cpp" />
+    <ClCompile Include="src\IO\InputParser.cpp" />
+    <ClCompile Include="src\IO\InputTextUtils.cpp" />
+    <ClCompile Include="src\IO\StringInputHandler.cpp" />
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\UIMenu\DeleteMenu\DeleteAllMenu.cpp" />
+    <ClCompile Include="src\UIMenu\DeleteMenu\DeleteMenu.cpp" />
+    <ClCompile Include="src\UIMenu\EditMenu\EditMenu.cpp" />
+    <ClCompile Include="src\UIMenu\AddMenu\AddMenu.cpp" />
+    <ClCompile Include="src\UIMenu\MainMenu.cpp" />
+    <ClCompile Include="src\UIMenu\SearchMenu\SearchActionMenuState.cpp" />
+    <ClCompile Include="src\UIMenu\SearchMenu\SearchAgainState.cpp" />
+    <ClCompile Include="src\UIMenu\SearchMenu\SearchDeleteItemState.cpp" />
+    <ClCompile Include="src\UIMenu\SearchMenu\SearchDeleteMenuState.cpp" />
+    <ClCompile Include="src\UIMenu\SearchMenu\SearchDeleteState.cpp" />
+    <ClCompile Include="src\UIMenu\SearchMenu\SearchEditItemState.cpp" />
+    <ClCompile Include="src\UIMenu\SearchMenu\SearchEditMenuState.cpp" />
+    <ClCompile Include="src\UIMenu\SearchMenu\SearchEditState.cpp" />
+    <ClCompile Include="src\UIMenu\SearchMenu\SearchEmptyMenuState.cpp" />
+    <ClCompile Include="src\UIMenu\SearchMenu\SearchInputDataState.cpp" />
+    <ClCompile Include="src\UIMenu\SearchMenu\SearchMenu.cpp" />
+    <ClCompile Include="src\UIMenu\AddMenu\AddAgainState.cpp" />
+    <ClCompile Include="src\UIMenu\AddMenu\AddEditStartState.cpp" />
+    <ClCompile Include="src\UIMenu\AddMenu\AddInputStartState.cpp" />
+    <ClCompile Include="src\UIMenu\AddMenu\AddReviewState.cpp" />
+    <ClCompile Include="src\UIMenu\AddMenu\AddSuccessState.cpp" />
+    <ClCompile Include="src\UIMenu\AddMenu\AskAddCancelState.cpp" />
+    <ClCompile Include="src\UIMenu\EditMenu\EditCancelState.cpp" />
+    <ClCompile Include="src\UIMenu\EditMenu\EditItemState.cpp" />
+    <ClCompile Include="src\UIMenu\EditMenu\EditStartState.cpp" />
+    <ClCompile Include="src\UIMenu\SearchMenu\SearchModeMenuState.cpp" />
+    <ClCompile Include="src\UIMenu\SearchMenu\SearchModeSelectState.cpp" />
+    <ClCompile Include="src\UIMenu\SearchMenu\SearchListState.cpp" />
+    <ClCompile Include="src\UIMenu\SearchMenu\SearchStartState.cpp" />
+    <ClCompile Include="src\UIMenu\ViewMenu\ViewActionMenuState.cpp" />
+    <ClCompile Include="src\UIMenu\ViewMenu\ViewDeleteState.cpp" />
+    <ClCompile Include="src\UIMenu\ViewMenu\ViewEditState.cpp" />
+    <ClCompile Include="src\UIMenu\ViewMenu\ViewEmptyState.cpp" />
+    <ClCompile Include="src\UIMenu\ViewMenu\ViewListState.cpp" />
+    <ClCompile Include="src\UIMenu\ViewMenu\ViewMenu.cpp" />
+    <ClCompile Include="src\UI\AddressBookUI.cpp" />
+    <ClCompile Include="src\UI\OutputPrintHandler.cpp" />
+    <ClCompile Include="src\UIMenu\PersonalDataInput\PersonalDataInput.cpp" />
+    <ClCompile Include="src\UIMenu\PersonalDataInput\InputAddressState.cpp" />
+    <ClCompile Include="src\UIMenu\PersonalDataInput\InputEmailState.cpp" />
+    <ClCompile Include="src\UIMenu\PersonalDataInput\InputNameState.cpp" />
+    <ClCompile Include="src\UIMenu\PersonalDataInput\InputPhoneState.cpp" />
+    <ClCompile Include="src\UIMenu\PersonalDataInput\InputZipCodeState.cpp" />
+    <ClCompile Include="src\UI\UIOutput.cpp" />
+    <ClCompile Include="src\UI\UIPrintHandler.cpp" />
+    <ClCompile Include="src\UI\UIUtils.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\Common\RuleEnums.hpp" />
+    <ClInclude Include="src\IO\CharInputHandler.hpp" />
+    <ClInclude Include="src\IO\IntInputHandler.hpp" />
+    <ClInclude Include="src\Common\DataType.hpp" />
+    <ClInclude Include="src\Common\ResultEnums.hpp" />
+    <ClInclude Include="src\Common\ResultUtils.hpp" />
+    <ClInclude Include="src\Common\VariantUtils.hpp" />
+    <ClInclude Include="src\Data\AddressBook.hpp" />
+    <ClInclude Include="src\Data\Personal.hpp" />
+    <ClInclude Include="src\IO\ErrorPrintHandler.hpp" />
+    <ClInclude Include="src\IO\InputHandler.hpp" />
+    <ClInclude Include="src\IO\InputParser.hpp" />
+    <ClInclude Include="src\IO\InputTextUtils.hpp" />
+    <ClInclude Include="src\IO\InputTextSource.hpp" />
+    <ClInclude Include="src\IO\StringInputHandler.hpp" />
+    <ClInclude Include="src\UIMenu\DeleteMenu\DeleteAllMenu.hpp" />
+    <ClInclude Include="src\UIMenu\DeleteMenu\DeleteMenu.hpp" />
+    <ClInclude Include="src\UIMenu\EditMenu\EditMenu.hpp" />
+    <ClInclude Include="src\UIMenu\AddMenu\AddMenu.hpp" />
+    <ClInclude Include="src\UIMenu\MainMenu.hpp" />
+    <ClInclude Include="src\UIMenu\SearchMenu\ISearchState.hpp" />
+    <ClInclude Include="src\UIMenu\SearchMenu\SearchActionMenuState.hpp" />
+    <ClInclude Include="src\UIMenu\SearchMenu\SearchAgainState.hpp" />
+    <ClInclude Include="src\UIMenu\SearchMenu\SearchDeleteItemState.hpp" />
+    <ClInclude Include="src\UIMenu\SearchMenu\SearchDeleteMenuState.hpp" />
+    <ClInclude Include="src\UIMenu\SearchMenu\SearchDeleteState.hpp" />
+    <ClInclude Include="src\UIMenu\SearchMenu\SearchEditItemState.hpp" />
+    <ClInclude Include="src\UIMenu\SearchMenu\SearchEditMenuState.hpp" />
+    <ClInclude Include="src\UIMenu\SearchMenu\SearchEditState.hpp" />
+    <ClInclude Include="src\UIMenu\SearchMenu\SearchEmptyMenuState.hpp" />
+    <ClInclude Include="src\UIMenu\SearchMenu\SearchInputDataState.hpp" />
+    <ClInclude Include="src\UIMenu\SearchMenu\SearchMenu.hpp" />
+    <ClInclude Include="src\UIMenu\AddMenu\AddAgainState.hpp" />
+    <ClInclude Include="src\UIMenu\AddMenu\AddEditStartState.hpp" />
+    <ClInclude Include="src\UIMenu\AddMenu\AddReviewState.hpp" />
+    <ClInclude Include="src\UIMenu\AddMenu\AddSuccessState.hpp" />
+    <ClInclude Include="src\UIMenu\AddMenu\AskAddCancelState.hpp" />
+    <ClInclude Include="src\UIMenu\EditMenu\EditCancelState.hpp" />
+    <ClInclude Include="src\UIMenu\EditMenu\EditItemState.hpp" />
+    <ClInclude Include="src\UIMenu\EditMenu\EditStartState.hpp" />
+    <ClInclude Include="src\UIMenu\AddMenu\IAddState.hpp" />
+    <ClInclude Include="src\UIMenu\AddMenu\AddInputStartState.hpp" />
+    <ClInclude Include="src\UIMenu\PersonalDataInput\IDataInputState.hpp" />
+    <ClInclude Include="src\UIMenu\EditMenu\IEditState.hpp" />
+    <ClInclude Include="src\UIMenu\SearchMenu\SearchModeSelectState.hpp" />
+    <ClInclude Include="src\UIMenu\SearchMenu\SearchModeMenuState.hpp" />
+    <ClInclude Include="src\UIMenu\SearchMenu\SearchListState.hpp" />
+    <ClInclude Include="src\UIMenu\SearchMenu\SearchStartState.hpp" />
+    <ClInclude Include="src\UIMenu\ViewMenu\IViewState.hpp" />
+    <ClInclude Include="src\UIMenu\ViewMenu\ViewActionMenuState.hpp" />
+    <ClInclude Include="src\UIMenu\ViewMenu\ViewDeleteState.hpp" />
+    <ClInclude Include="src\UIMenu\ViewMenu\ViewEditState.hpp" />
+    <ClInclude Include="src\UIMenu\ViewMenu\ViewListState.hpp" />
+    <ClInclude Include="src\UIMenu\ViewMenu\ViewMenu.hpp" />
+    <ClInclude Include="src\UI\AddressBookUI.hpp" />
+    <ClInclude Include="src\UI\OutputPrintHandler.hpp" />
+    <ClInclude Include="src\UIMenu\PersonalDataInput\PersonalDataInput.hpp" />
+    <ClInclude Include="src\UIMenu\PersonalDataInput\InputAddressState.hpp" />
+    <ClInclude Include="src\UIMenu\PersonalDataInput\InputEmailState.hpp" />
+    <ClInclude Include="src\UIMenu\PersonalDataInput\InputNameState.hpp" />
+    <ClInclude Include="src\UIMenu\PersonalDataInput\InputPhoneState.hpp" />
+    <ClInclude Include="src\UIMenu\PersonalDataInput\InputZipCodeState.hpp" />
+    <ClInclude Include="src\UI\UICommonData.hpp" />
+    <ClInclude Include="src\UI\UICommonHeader.hpp" />
+    <ClInclude Include="src\UI\UIOutput.hpp" />
+    <ClInclude Include="src\UI\UIPrintHandler.hpp" />
+    <ClInclude Include="src\UI\UIUtils.hpp" />
+    <ClInclude Include="src\UIMenu\ViewMenu\ViewEmptyState.hpp" />
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{13166f3f-2ae9-45bb-8101-d5cd196dee8d}</ProjectGuid>
+    <RootNamespace>AddressBook</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
